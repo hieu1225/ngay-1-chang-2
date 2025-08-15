@@ -1,0 +1,9 @@
+anime_manager/
+├── anime_images/          # Thư mục lưu trữ ảnh anime
+├── config.py
+├── sql_queries.py
+├── db_logic.py
+├── ui_components.py       # Chứa các lớp UI con (Login, Register, MainApp)
+├── app_logic.py           # Chứa logic xử lý sự kiện UI và điều phối
+├── main.py
+└── (database_setup.sql)   # File SQL để tạo bảng ban đầu (tùy chọn, có thể tạo bằng code)
